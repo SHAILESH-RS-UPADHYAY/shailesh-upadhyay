@@ -101,7 +101,7 @@ export const experience: {
     note: 'Clinic app, website and ads',
     period: 'Jan 2026 – May 2026',
     accent: 'cyan',
-    file: 'devine-cdc.log',
+    file: 'contract.log',
     lines: [
       '→ Built the clinic app for parents, therapists and admins',
       '  Supabase row-level security · on the web and on Android (Capacitor)',
@@ -109,11 +109,14 @@ export const experience: {
       '→ Then the public website (devinecdc.in) and a landing page',
       '  site: Next.js + React + TypeScript · tuned for Core Web Vitals',
       '→ Ran their Google and Meta ad campaigns',
+      '→ Alongside Devine: LÜQ, a prototype for an international company',
+      '  reads one of 7 emotions from text and changes its visuals to match',
     ],
     stack: ['Next.js', 'React', 'TypeScript', 'Supabase', 'Capacitor', 'Tailwind', 'Google Ads', 'Meta Ads'],
     links: [
       { label: 'devinecdc.in', href: 'https://devinecdc.in' },
       { label: 'Dashboard demo', href: 'https://demo.devinecdc.in' },
+      { label: 'LÜQ prototype', href: 'https://shailesh-rs-upadhyay.github.io/luq-prototype/' },
     ],
   },
   /* Hidden for now (FAR Labs / Dizzaract). Uncomment to show it again.
