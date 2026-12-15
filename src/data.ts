@@ -197,7 +197,7 @@ export const projects: {
     ],
     stack: ['Next.js', 'TypeScript', 'Supabase', 'Pinecone', 'Vercel Cron', 'Gmail API', 'Chrome Extension'],
     links: [
-      { label: 'Live site', href: 'https://radar-neon-theta.vercel.app/' },
+      { label: 'Live site', href: 'https://radar-jobs.tech/' },
       { label: 'Code', href: 'https://github.com/SHAILESH-RS-UPADHYAY/radar' },
       { label: 'Case study', href: 'https://github.com/SHAILESH-RS-UPADHYAY/SHAILESH-RS-UPADHYAY/blob/main/work/radar.md' },
     ],
@@ -332,10 +332,10 @@ export const products: {
   links: Link[]
 }[] = [
   {
-    slug: 'radar', name: 'RADAR', kind: 'AI job-intelligence engine', status: 'Live', accent: 'emerald', mark: 'radar', shot: 'radar', host: 'radar-neon-theta.vercel.app', deep: 'radar',
+    slug: 'radar', name: 'RADAR', kind: 'AI job-intelligence engine', status: 'Live', accent: 'emerald', mark: 'radar', shot: 'radar', host: 'radar-jobs.tech', deep: 'radar',
     text: 'Collects jobs from 30+ sources every 6 hours, checks each posting is real, scores it against your resume and opens the application already filled.',
     stack: ['Next.js', 'Supabase', 'Pinecone'],
-    links: [{ label: 'Live', href: 'https://radar-neon-theta.vercel.app/' }, { label: 'Code', href: 'https://github.com/SHAILESH-RS-UPADHYAY/radar' }],
+    links: [{ label: 'Live', href: 'https://radar-jobs.tech/' }, { label: 'Code', href: 'https://github.com/SHAILESH-RS-UPADHYAY/radar' }],
   },
   {
     slug: 'vettly', name: 'Vettly', kind: 'AI interview-prep studio', status: 'Live', accent: 'violet', mark: 'router', shot: 'vettly', host: 'vettly-sigma.vercel.app', deep: 'vettly',
