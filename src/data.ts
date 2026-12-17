@@ -222,7 +222,7 @@ export const projects: {
     metrics: [
       { v: '80K', l: 'char RAG context' },
       { v: '4', l: 'LLM providers' },
-      { v: '9', l: 'question tracks' },
+      { v: '50+', l: 'users' },
     ],
     lines: [
       '# resume + repos + JD + STAR stories → one priority-ordered context',
