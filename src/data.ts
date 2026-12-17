@@ -11,7 +11,7 @@ export const profile = {
   focus: ['LLMs', 'RAG Systems', 'AI Agents', 'Full-Stack'],
   tagline: 'I put models into production and keep them running.',
   summary:
-    "AI engineer. I build LLM pipelines, RAG search and agents, and the FastAPI and Next.js products around them. I like finding out why a system is slow: on AgentHub it was LLM streaming, and token rate limits plus connection pooling took p95 from 1.2s to 660ms. I'm shipping AgentHub with a US engineering team now, and I own its deployments, at 99.9% uptime. Before that I spent five months on contract for Devine Child Development Centre, a therapy clinic for children in Gurugram, where I built their app and website and ran their Google and Meta ads.",
+    "AI engineer. I build LLM pipelines, RAG search and agents, and the FastAPI and Next.js products around them. I like finding out why a system is slow: on AgentHub it was LLM streaming, and token rate limits plus connection pooling took p95 from 1.2s to 660ms. I'm shipping AgentHub with a US engineering team now, and I own its deployments, at 99.9% uptime. I've deployed an LLM myself (Qwen3-4B on Ollama) and run apps on cloud servers (Oracle Cloud, AWS). Before that I spent five months on contract for Devine Child Development Centre, a therapy clinic for children in Gurugram, where I built their app and website and ran their Google and Meta ads.",
   current: 'WebVory',
   location: 'India',
   email: 'shaileshrsupadhyay@gmail.com',
@@ -90,9 +90,15 @@ export const experience: {
       '  token rate limits + connection pooling · p95 1.2s → 660ms',
       '→ I own deployments: Docker images, production Compose,',
       '  the GitHub Actions pipeline every release goes through · 99.9% uptime',
+      '→ Deployed a local LLM (Qwen3-4B via Ollama) behind FastAPI',
+      '  Docker Compose, GPU support, health checks',
+      '  a rules-first pipeline sends only messy inputs to the model',
+      '→ Self-hosted a full-stack app on an Oracle Cloud Ubuntu VM',
+      '  Caddy HTTPS, pm2, self-hosted Supabase/PostgreSQL',
+      '  GitHub Actions deploy pipeline with automatic rollback',
       '# 251 backend tests',
     ],
-    stack: ['FastAPI', 'asyncio', 'React', 'TypeScript', 'SQLite', 'pgvector', 'Slack API', 'Docker', 'GitHub Actions'],
+    stack: ['FastAPI', 'asyncio', 'React', 'TypeScript', 'SQLite', 'pgvector', 'Slack API', 'Docker', 'GitHub Actions', 'Ollama', 'Oracle Cloud'],
     links: [],
   },
   {
@@ -508,6 +514,7 @@ export const skills: { title: string; sub: string; accent: Accent; file: string;
     file: 'ai.sys',
     lines: [
       '→ LLMs       OpenAI, Gemini, Claude, Groq',
+      '→ Local LLM  Ollama, Qwen3',
       '→ RAG        LangChain, pgvector, OpenAI embeddings',
       '→ Agents     tool-using agents, approval steps',
       '→ Vector DB  ChromaDB, Pinecone, FAISS, pgvector',
