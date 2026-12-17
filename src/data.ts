@@ -11,7 +11,7 @@ export const profile = {
   focus: ['LLMs', 'RAG Systems', 'AI Agents', 'Full-Stack'],
   tagline: 'I put models into production and keep them running.',
   summary:
-    "AI engineer. I build LLM pipelines, RAG search and agents, and the FastAPI and Next.js products around them. I like finding out why a system is slow: on AgentHub it was LLM streaming, and token rate limits plus connection pooling took p95 from 1.2s to 660ms. I'm shipping AgentHub with a US engineering team now, and I own its deployments, at 99.9% uptime. I've deployed an LLM myself (Qwen3-4B on Ollama) and run apps on cloud servers (Oracle Cloud, AWS). Before that I spent five months on contract for Devine Child Development Centre, a therapy clinic for children in Gurugram, where I built their app and website and ran their Google and Meta ads.",
+    "AI engineer. I build LLM pipelines, RAG search and agents, and the FastAPI and Next.js products around them. I like finding out why a system is slow: on AgentHub it was LLM streaming, and token rate limits plus connection pooling took p95 from 1.2s to 660ms. I'm shipping AgentHub with a US engineering team now, and I own its deployments, at 99.9% uptime. We also fine-tuned Gemma 4 on company data with QLoRA and serve it with vLLM on our own GPU server; it runs the company's e-commerce work on five marketplaces and its ad campaigns. Before that I spent five months on contract for Devine Child Development Centre, a therapy clinic for children in Gurugram, where I built their app and website and ran their Google and Meta ads.",
   current: 'WebVory',
   location: 'India',
   email: 'shaileshrsupadhyay@gmail.com',
@@ -72,13 +72,19 @@ export const experience: {
   links: Link[]
 }[] = [
   {
-    role: 'AI Backend Engineer',
+    role: 'AI Engineer (Full-Stack & ML)',
     org: 'WebVory',
-    note: 'US-based · AI agent platform and backend services',
+    note: 'US-based · LLM fine-tuning and AI agents for e-commerce',
     period: 'Jun 2026 – Present',
     accent: 'emerald',
     file: 'webvory.log',
     lines: [
+      '→ Fine-tuned Gemma 4 26B-A4B (MoE) on company data, with the team',
+      '  QLoRA training · served with vLLM on our on-prem GPU server (24 GB)',
+      '  we also trained the bot that answers customers and handles orders',
+      '→ The model runs the e-commerce work on 5 marketplaces',
+      '  Amazon, eBay, Walmart, Shein, TikTok Shop · Google and Meta ads',
+      '  plugins for Reviews.io, Klaviyo and more, run by the agent',
       '→ Built AgentHub, where an operations team runs AI agents',
       '  React 19 + TypeScript + FastAPI + SQLite',
       '  scheduled workflows, an approval step before an agent acts',
@@ -86,19 +92,14 @@ export const experience: {
       '→ Wrote its RAG assistant (pgvector, OpenAI embeddings)',
       '  answers only from documents the asking user may see',
       '→ Slack app that onboards staff and posts live run progress',
+      '  one staff dashboard ties the tools together',
       '→ Async FastAPI streaming for LLM calls, with the US team',
       '  token rate limits + connection pooling · p95 1.2s → 660ms',
       '→ I own deployments: Docker images, production Compose,',
       '  the GitHub Actions pipeline every release goes through · 99.9% uptime',
-      '→ Deployed a local LLM (Qwen3-4B via Ollama) behind FastAPI',
-      '  Docker Compose, GPU support, health checks',
-      '  a rules-first pipeline sends only messy inputs to the model',
-      '→ Self-hosted a full-stack app on an Oracle Cloud Ubuntu VM',
-      '  Caddy HTTPS, pm2, self-hosted Supabase/PostgreSQL',
-      '  GitHub Actions deploy pipeline with automatic rollback',
       '# 251 backend tests',
     ],
-    stack: ['FastAPI', 'asyncio', 'React', 'TypeScript', 'SQLite', 'pgvector', 'Slack API', 'Docker', 'GitHub Actions', 'Ollama', 'Oracle Cloud'],
+    stack: ['Gemma 4', 'QLoRA', 'vLLM', 'FastAPI', 'asyncio', 'React', 'TypeScript', 'SQLite', 'pgvector', 'Slack API', 'Docker', 'GitHub Actions'],
     links: [],
   },
   {
@@ -513,8 +514,8 @@ export const skills: { title: string; sub: string; accent: Accent; file: string;
     accent: 'emerald',
     file: 'ai.sys',
     lines: [
-      '→ LLMs       OpenAI, Gemini, Claude, Groq',
-      '→ Local LLM  Ollama, Qwen3',
+      '→ LLMs       OpenAI, Claude, Gemini, Groq, Bedrock',
+      '→ Serving    vLLM, Ollama',
       '→ RAG        LangChain, pgvector, OpenAI embeddings',
       '→ Agents     tool-using agents, approval steps',
       '→ Vector DB  ChromaDB, Pinecone, FAISS, pgvector',
@@ -527,8 +528,8 @@ export const skills: { title: string; sub: string; accent: Accent; file: string;
     accent: 'rose',
     file: 'ml.sys',
     lines: [
-      '→ Training   PyTorch',
-      '→ NLP        SpaCy NER, Sentence Transformers',
+      '→ Training   PyTorch, QLoRA and LoRA fine-tuning',
+      '→ NLP        spaCy NER, Sentence Transformers',
     ],
   },
   {
@@ -545,7 +546,7 @@ export const skills: { title: string; sub: string; accent: Accent; file: string;
     ],
   },
   {
-    title: 'DevOps & databases',
+    title: 'Cloud & databases',
     sub: 'Shipping and keeping it up',
     accent: 'amber',
     file: 'ops.sys',
