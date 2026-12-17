@@ -11,7 +11,7 @@ export const profile = {
   focus: ['LLMs', 'RAG Systems', 'AI Agents', 'Full-Stack'],
   tagline: 'I put models into production and keep them running.',
   summary:
-    "AI engineer. I build LLM pipelines, RAG search and agents, and the FastAPI and Next.js products around them. I like finding out why a system is slow: on AgentHub it was LLM streaming, and token rate limits plus connection pooling took p95 from 1.2s to 660ms. I'm shipping AgentHub with a US engineering team now, and I own its deployments, at 99.9% uptime. We also fine-tuned Gemma 4 on company data with QLoRA and serve it with vLLM on our own GPU server; it runs the company's e-commerce work on five marketplaces and its ad campaigns. Before that I spent five months on contract for Devine Child Development Centre, a therapy clinic for children in Gurugram, where I built their app and website and ran their Google and Meta ads.",
+    "AI engineer. I build LLM pipelines, RAG search and agents, and the FastAPI and Next.js products around them. I like finding out why a system is slow: on AgentHub it was LLM streaming, and token rate limits plus connection pooling took p95 from 1.2s to 660ms. I'm shipping AgentHub with a US engineering team now, and I own its deployments. We also fine-tuned Gemma 4 on company data with QLoRA and serve it 4-bit quantized with vLLM on our own GPU server; it runs the company's e-commerce work on five marketplaces and its ad campaigns. Before that I spent five months on contract for Devine Child Development Centre, a therapy clinic for children in Gurugram, where I built their app and website and ran their Google and Meta ads.",
   current: 'WebVory',
   location: 'India',
   email: 'shaileshrsupadhyay@gmail.com',
@@ -44,7 +44,7 @@ export const stats = [
   { prefix: '−', to: 45, dec: 0, suffix: '%', label: 'p95 latency on LLM streaming, 1.2s → 660ms' },
   // { prefix: '<', to: 15, dec: 0, suffix: 'ms', label: 'production inference with ONNX + TensorRT' }, // hidden with FAR Labs
   { prefix: '', to: 20, dec: 0, suffix: '', label: 'products shipped, 12 of them live' },
-  { prefix: '', to: 99.9, dec: 1, suffix: '%', label: 'uptime on the deploys I own' },
+  { prefix: '', to: 50, dec: 0, suffix: '+', label: 'people using Vettly' },
   { prefix: '', to: 87.1, dec: 1, suffix: '%', label: 'F1 on address-extraction NER' },
 ]
 
@@ -96,7 +96,7 @@ export const experience: {
       '→ Async FastAPI streaming for LLM calls, with the US team',
       '  token rate limits + connection pooling · p95 1.2s → 660ms',
       '→ I own deployments: Docker images, production Compose,',
-      '  the GitHub Actions pipeline every release goes through · 99.9% uptime',
+      '  the GitHub Actions pipeline every release goes through',
       '# 251 backend tests',
     ],
     stack: ['Gemma 4', 'QLoRA', 'vLLM', 'FastAPI', 'asyncio', 'React', 'TypeScript', 'SQLite', 'pgvector', 'Slack API', 'Docker', 'GitHub Actions'],
