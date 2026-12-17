@@ -198,7 +198,7 @@ export const projects: {
       '→ Recruiter replies in Gmail move each application forward',
       '# 230+ tests',
     ],
-    stack: ['Next.js', 'TypeScript', 'Supabase', 'Pinecone', 'Vercel Cron', 'Gmail API', 'Chrome Extension'],
+    stack: ['Next.js', 'TypeScript', 'Supabase', 'Pinecone', 'Oracle Cloud', 'Gmail API', 'Chrome Extension'],
     links: [
       { label: 'Live site', href: 'https://radar-jobs.tech/' },
       { label: 'Code', href: 'https://github.com/SHAILESH-RS-UPADHYAY/radar' },
@@ -543,10 +543,10 @@ export const skills: { title: string; sub: string; accent: Accent; file: string;
     accent: 'amber',
     file: 'ops.sys',
     lines: [
-      '→ Deploy     Docker, Docker Compose, Vercel Cron',
+      '→ Deploy     Docker, Docker Compose, Caddy, pm2',
       '→ CI/CD      GitHub Actions',
       '→ Data       PostgreSQL, Redis, SQLite, Supabase',
-      '→ Tooling    Git, Linux',
+      '→ Tooling    Git, Linux, Oracle Cloud, AWS',
     ],
   },
 ]
