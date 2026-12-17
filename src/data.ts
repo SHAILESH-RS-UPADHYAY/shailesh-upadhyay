@@ -80,11 +80,11 @@ export const experience: {
     file: 'webvory.log',
     lines: [
       '→ Fine-tuned Gemma 4 26B-A4B (MoE) on company data, with the team',
-      '  QLoRA training · served with vLLM on our on-prem GPU server (24 GB)',
+      '  QLoRA training · adapter merged · served with vLLM on our on-prem GPU server (24 GB)',
       '  we also trained the bot that answers customers and handles orders',
       '→ The model runs the e-commerce work on 5 marketplaces',
       '  Amazon, eBay, Walmart, Shein, TikTok Shop · Google and Meta ads',
-      '  plugins for Reviews.io, Klaviyo and more, run by the agent',
+      '  tool functions for Reviews.io, Klaviyo, Nabu and more, run by the agent',
       '→ Built AgentHub, where an operations team runs AI agents',
       '  React 19 + TypeScript + FastAPI + SQLite',
       '  scheduled workflows, an approval step before an agent acts',
@@ -103,7 +103,7 @@ export const experience: {
     links: [],
   },
   {
-    role: 'Full-Stack AI Developer (Contract)',
+    role: 'AI Full-Stack Developer (Contract)',
     org: 'Devine Child Development Centre',
     note: 'Clinic app, website and ads',
     period: 'Jan 2026 – May 2026',
