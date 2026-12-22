@@ -236,7 +236,7 @@ export const projects: {
     ],
     stack: ['Python', 'FastAPI', 'WebSockets', 'Neon', 'Clerk', 'Deepgram'],
     links: [
-      { label: 'Live app', href: 'https://vettly-sigma.vercel.app/' },
+      { label: 'Live app', href: 'https://vettly.80-225-226-224.sslip.io/' },
       { label: 'Code', href: 'https://github.com/SHAILESH-RS-UPADHYAY/vettly' },
       { label: 'Case study', href: 'https://github.com/SHAILESH-RS-UPADHYAY/SHAILESH-RS-UPADHYAY/blob/main/work/vettly.md' },
     ],
@@ -348,10 +348,10 @@ export const products: {
     links: [{ label: 'Live', href: 'https://radar-jobs.tech/' }, { label: 'Code', href: 'https://github.com/SHAILESH-RS-UPADHYAY/radar' }],
   },
   {
-    slug: 'vettly', name: 'Vettly', kind: 'AI interview-prep studio', status: 'Live', accent: 'violet', mark: 'router', shot: 'vettly', host: 'vettly-sigma.vercel.app', deep: 'vettly',
+    slug: 'vettly', name: 'Vettly', kind: 'AI interview-prep studio', status: 'Live', accent: 'violet', mark: 'router', shot: 'vettly', host: 'vettly.80-225-226-224.sslip.io', deep: 'vettly',
     text: 'Turns your resume, GitHub and target job into interview prep grounded in your real work, then checks every answer for sounding human.',
     stack: ['FastAPI', 'Python', 'Neon'],
-    links: [{ label: 'Live', href: 'https://vettly-sigma.vercel.app/' }, { label: 'Code', href: 'https://github.com/SHAILESH-RS-UPADHYAY/vettly' }],
+    links: [{ label: 'Live', href: 'https://vettly.80-225-226-224.sslip.io/' }, { label: 'Code', href: 'https://github.com/SHAILESH-RS-UPADHYAY/vettly' }],
   },
   {
     slug: 'eves', name: 'EVES', kind: 'Meeting-intelligence desktop app', status: 'Desktop', accent: 'cyan', mark: 'wave', deep: 'eves',
@@ -432,10 +432,10 @@ export const products: {
     links: [{ label: 'Code', href: 'https://github.com/SHAILESH-RS-UPADHYAY/panna-rag' }],
   },
   {
-    slug: 'shiori', name: 'Shiori', kind: 'Personal life OS', status: 'Live', accent: 'rose', mark: 'shiori.webp', shot: 'shiori', host: 'shiori-nu.vercel.app',
+    slug: 'shiori', name: 'Shiori', kind: 'Personal life OS', status: 'Live', accent: 'rose', mark: 'shiori.webp', shot: 'shiori', host: 'shiori-73v.pages.dev',
     text: 'Type anything and it is kept: money by day and month, debts, people, music and things you learned. It stays private and local-first.',
     stack: ['React', 'Dexie', 'Supabase', 'Capacitor'],
-    links: [{ label: 'Live', href: 'https://shiori-nu.vercel.app/' }],
+    links: [{ label: 'Live', href: 'https://shiori-73v.pages.dev/' }],
   },
   {
     slug: 'devine', name: 'Devine CDC', kind: 'Client website', status: 'Live', accent: 'rose', mark: 'devine-cdc.webp', shot: 'devine', host: 'devinecdc.in',

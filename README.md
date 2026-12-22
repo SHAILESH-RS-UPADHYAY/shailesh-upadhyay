@@ -30,7 +30,7 @@
 <div align="center">
 
 **RADAR** [live](https://radar-jobs.tech/) &nbsp;│&nbsp;
-**Vettly** [live](https://vettly-sigma.vercel.app/) &nbsp;│&nbsp;
+**Vettly** [live](https://vettly.80-225-226-224.sslip.io/) &nbsp;│&nbsp;
 **EVES** desktop app, demo on request &nbsp;│&nbsp;
 **Blueprint.sh** [live](https://blueprint-sh.vercel.app/) · [code](https://github.com/SHAILESH-RS-UPADHYAY/blueprint-sh) &nbsp;│&nbsp;
 **Autopsy** [live](https://autopsy-casefile.vercel.app/) · [code](https://github.com/SHAILESH-RS-UPADHYAY/autopsy) &nbsp;│&nbsp;
@@ -38,7 +38,7 @@
 **Devine CDC** [site](https://devinecdc.in) · [portal demo](https://demo.devinecdc.in) &nbsp;│&nbsp;
 **Food Cart** [live](https://food-cart-roan.vercel.app/) · [code](https://github.com/SHAILESH-RS-UPADHYAY/food-cart) &nbsp;│&nbsp;
 **Barfani Basket** [live](https://barfanibasket.in) &nbsp;│&nbsp;
-**Shiori** [live](https://shiori-nu.vercel.app/) &nbsp;│&nbsp;
+**Shiori** [live](https://shiori-73v.pages.dev/) &nbsp;│&nbsp;
 **Simplify Money** [code](https://github.com/SHAILESH-RS-UPADHYAY/simplify-money-backend)
 
 <sub>More: <b>Inkly</b> print-on-demand mobile app · <a href="https://github.com/SHAILESH-RS-UPADHYAY/webvory-scalable-analytics-engine"><b>Analytics Engine</b></a> 1.3M records under 2s · <a href="https://github.com/SHAILESH-RS-UPADHYAY/autoflow"><b>AutoFlow</b></a> GenAI reports · <a href="https://github.com/SHAILESH-RS-UPADHYAY/finance-dashboard-backend"><b>Finance API</b></a> role-based access</sub>
