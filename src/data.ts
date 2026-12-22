@@ -89,7 +89,7 @@ export const experience: {
       '  React 19 + TypeScript + FastAPI + SQLite',
       '  scheduled workflows, an approval step before an agent acts',
       '  access by role and department, 48-hour undo on deletes',
-      '→ Wrote its RAG assistant (pgvector, OpenAI embeddings)',
+      '→ Wrote its RAG assistant (pgvector, Sentence Transformers)',
       '  answers only from documents the asking user may see',
       '→ Slack app that onboards staff and posts live run progress',
       '  one staff dashboard ties the tools together',
@@ -516,7 +516,7 @@ export const skills: { title: string; sub: string; accent: Accent; file: string;
     lines: [
       '→ LLMs       OpenAI, Claude, Gemini, Groq, Bedrock',
       '→ Serving    vLLM, Ollama',
-      '→ RAG        LangChain, pgvector, OpenAI embeddings',
+      '→ RAG        LangChain, pgvector, Sentence Transformers',
       '→ Agents     tool-using agents, approval steps',
       '→ Vector DB  ChromaDB, Pinecone, FAISS, pgvector',
       '→ Voice AI   Whisper, Deepgram',
